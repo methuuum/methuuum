@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner-miami.svg" width="100%" alt="Methum Nethmal — Designed with purpose. Built with passion." />
+  <img src="assets/methum-header-miami-v3.svg" width="100%" alt="Methum Nethmal — Designed with purpose. Built with passion." />
 
   <br />
 
@@ -92,5 +92,5 @@ Explore my [repositories](https://github.com/methuuum?tab=repositories) and [con
 ---
 
 <div align="center">
-  <img src="assets/profile-footer.svg" width="100%" alt="Methum Nethmal — Designed with purpose. Built with passion. Created by Methum TP · Sri Lanka" />
+  <img src="assets/methum-footer-miami-v3.svg" width="100%" alt="Methum Nethmal — Designed with purpose. Built with passion. Created by Methum TP · Sri Lanka" />
 </div>
