@@ -55,13 +55,9 @@ Two applications. One design language.
 
 ## Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| Desktop development | Tauri · Rust · Windows |
-| Frontend | HTML5 · CSS3 · JavaScript |
-| Development tools | Git · GitHub · Visual Studio Code |
-| Build & release | GitHub Actions · Windows installers |
-| Design | Dark UI · Glass-inspired interfaces · Consistent branding |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,rust,tauri,git,github,vscode,githubactions&theme=dark" alt="HTML5, CSS3, JavaScript, Rust, Tauri, Git, GitHub, Visual Studio Code and GitHub Actions" />
+</div>
 
 ## The M Design Philosophy
 
