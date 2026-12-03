@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Methum Nethmal — M Software, modern desktop apps with one connected design language" />
+  <img src="assets/profile-banner-miami.svg" width="100%" alt="Methum Nethmal — modern desktop apps with one connected design language" />
 
   <br />
 
