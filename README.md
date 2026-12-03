@@ -25,7 +25,7 @@ Two applications. One design language.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/methuuum/m-capture"><img src="assets/m-capture.png" width="100%" alt="M Capture — Windows screen recorder" /></a>
+      <a href="https://github.com/methuuum/m-capture"><img src="https://raw.githubusercontent.com/methuuum/m-capture/main/web/assets/m-capture-logo.png" width="112" alt="M Capture original app logo" /></a>
       <h3>M Capture</h3>
       A modern Windows screen recorder designed for a clean, streamlined recording experience.
       <ul>
@@ -38,7 +38,7 @@ Two applications. One design language.
       <a href="https://github.com/methuuum/m-capture">Repository</a> &nbsp;·&nbsp; <a href="https://github.com/methuuum/m-capture/releases">Releases</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/methuuum/m-player"><img src="assets/m-player.png" width="100%" alt="M Player — Windows media player" /></a>
+      <a href="https://github.com/methuuum/m-player"><img src="https://raw.githubusercontent.com/methuuum/m-player/main/web/app-icon.png" width="112" alt="M Player original app logo" /></a>
       <h3>M Player</h3>
       A modern desktop media player with a glass-inspired interface and intuitive playback controls.
       <ul>
