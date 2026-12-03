@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-<title id="title">Methum Nethmal</title><desc id="desc">Modern desktop apps. One connected design language.</desc>
+<title id="title">Methum Nethmal</title><desc id="desc">Designed with purpose. Built with passion.</desc>
 <defs>
 <linearGradient id="base" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#32152c"/><stop offset=".46" stop-color="#10111d"/><stop offset="1" stop-color="#102b52"/></linearGradient>
 <radialGradient id="pink"><stop stop-color="#ed2098" stop-opacity=".20"/><stop offset="1" stop-color="#ed2098" stop-opacity="0"/></radialGradient>
@@ -20,7 +20,7 @@
 <path d="M102 208V148L141 186L180 148V208" stroke="url(#logo)" stroke-width="14" fill="none" stroke-linejoin="round" filter="url(#glow)" opacity=".58"/>
 <path d="M102 208V148L141 186L180 148V208" stroke="url(#logo)" stroke-width="14" fill="none" stroke-linejoin="round"/>
 <text x="246" y="187" font-size="68" font-weight="700" fill="#f5f2ff">Methum Nethmal</text>
-<text x="248" y="235" font-size="24" fill="#b7bfd4">Modern desktop apps. One connected design language.</text>
+<text x="248" y="235" font-size="24" fill="#b7bfd4">Designed with purpose. Built with passion.</text>
 <path d="M70 293H1210" stroke="#494056"/>
 <text x="70" y="327" font-size="15" fill="#b2b7cd">DESIGN / DEVELOP / REFINE</text>
 <text x="1210" y="327" font-size="15" fill="#d5b4e8" text-anchor="end">BUILT BY METHUUUM</text>
