@@ -20,11 +20,11 @@ My current focus is **M Software** — a growing family of modern Windows deskto
 
 ## M Software Collection
 
-Two applications. One design language.
+Three applications. One design language.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/methuuum/m-capture"><img src="https://raw.githubusercontent.com/methuuum/m-capture/main/web/assets/m-capture-logo.png" width="112" alt="M Capture original app logo" /></a>
       <h3>M Capture</h3>
       A modern Windows screen recorder designed for a clean, streamlined recording experience.
@@ -37,7 +37,7 @@ Two applications. One design language.
       <br /><br />
       <a href="https://github.com/methuuum/m-capture">Repository</a> &nbsp;·&nbsp; <a href="https://github.com/methuuum/m-capture/releases">Releases</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/methuuum/m-player"><img src="https://raw.githubusercontent.com/methuuum/m-player/main/web/app-icon.png" width="112" alt="M Player original app logo" /></a>
       <h3>M Player</h3>
       A modern desktop media player with a glass-inspired interface and intuitive playback controls.
@@ -50,13 +50,28 @@ Two applications. One design language.
       <br /><br />
       <a href="https://github.com/methuuum/m-player">Repository</a> &nbsp;·&nbsp; <a href="https://github.com/methuuum/m-player/releases">Releases</a>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/methuuum/m-remote"><img src="https://raw.githubusercontent.com/methuuum/m-remote/main/branding/logo.png" width="112" alt="M Remote original app logo" /></a>
+      <h3>M Remote</h3>
+      Your PC. One tap away. Native PC control from Android over a trusted private network.
+      <ul>
+        <li>Wake-on-LAN and PC power controls</li>
+        <li>Desktop preview, wireless input and media controls</li>
+        <li>File transfer and resource monitoring</li>
+      </ul>
+      <strong>Windows · Android · Go · Java</strong>
+      <br /><br />
+      <sub>Development preview · Real-device and security validation pending.</sub>
+      <br /><br />
+      <a href="https://github.com/methuuum/m-remote">Repository</a> &nbsp;·&nbsp; <a href="https://github.com/methuuum/m-remote/releases">Releases</a>
+    </td>
   </tr>
 </table>
 
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,rust,tauri,git,github,vscode,githubactions&theme=dark" alt="HTML5, CSS3, JavaScript, Rust, Tauri, Git, GitHub, Visual Studio Code and GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,rust,tauri,go,java,gradle,androidstudio,git,github,vscode,githubactions&theme=dark&perline=7" alt="HTML5, CSS3, JavaScript, Rust, Tauri, Go, Java, Gradle, Android Studio, Git, GitHub, Visual Studio Code and GitHub Actions" />
 </div>
 
 ## The M Design Philosophy
