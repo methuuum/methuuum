@@ -74,6 +74,14 @@ Three applications. One design language.
   <img src="https://skillicons.dev/icons?i=html,css,js,rust,tauri,go,java,gradle,androidstudio,git,github,vscode,githubactions&theme=dark&perline=7" alt="HTML5, CSS3, JavaScript, Rust, Tauri, Go, Java, Gradle, Android Studio, Git, GitHub, Visual Studio Code and GitHub Actions" />
 </div>
 
+## Coding Language Stats
+
+<div align="center">
+  <img src="assets/language-stats-2026-12-05.svg" width="100%" alt="Coding language distribution: JavaScript 40.72%, CSS 32.48%, HTML 17.81%, Go 2.76%, Rust 2.72%, Java 2.40%, C# 0.72%, Other 0.40%" />
+</div>
+
+<sub>Snapshot of source-file bytes across six public project repositories, including both Gonagamuwa Stores versions. File-extension-based estimate, not GitHub Linguist statistics or a measure of proficiency. Private repositories, images, documentation, and configuration files are excluded. Updated 2026-12-05.</sub>
+
 ## The M Design Philosophy
 
 **One family. One experience.**
